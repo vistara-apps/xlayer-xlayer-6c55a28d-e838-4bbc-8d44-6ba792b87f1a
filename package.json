@@ -1,0 +1,32 @@
+{
+  "name": "vividchain-xlayer",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.1.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "wagmi": "^2.12.29",
+    "viem": "^2.21.45",
+    "@tanstack/react-query": "^5.62.8",
+    "@heroicons/react": "^2.1.1",
+    "@web3modal/wagmi": "^3.5.6",
+    "typescript": "5.3.3",
+    "@types/node": "20.11.19",
+    "@types/react": "18.2.57",
+    "@types/react-dom": "18.2.19"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.1",
+    "postcss": "^8.4.35",
+    "autoprefixer": "^10.4.17",
+    "eslint": "8.56.0",
+    "eslint-config-next": "14.1.0"
+  }
+}
